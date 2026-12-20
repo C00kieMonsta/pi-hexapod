@@ -73,7 +73,7 @@ SOFTWARE.
 
 https://github.com/google-ai-edge/mediapipe, Apache-2.0.
 
-`hexapod/static/vendor/mediapipe/` vendors the `@mediapipe/tasks-vision`
-0.10.32 JS bundle unmodified. `tools/fetch-hand-assets.sh` downloads its wasm
-and the `hand_landmarker.task` model, which are not committed. The license text
-is in [hexapod/static/vendor/mediapipe/LICENSE](hexapod/static/vendor/mediapipe/LICENSE).
+The vendored `vision_bundle.mjs` and `wasm/vision_wasm_internal.js` come from
+`@mediapipe/tasks-vision` 0.10.32. `tools/fetch-hand-assets.sh` downloads the
+WebAssembly binary and Hand Landmarker model separately.
+[Apache 2.0 license text](hexapod/static/vendor/mediapipe/LICENSE)

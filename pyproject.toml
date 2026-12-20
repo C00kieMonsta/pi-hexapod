@@ -3,6 +3,12 @@ name = "pi-hexapod"
 version = "0.1.0"
 description = "Raspberry Pi control stack for a MakeYourPet Chica hexapod: gaits, IK, IMU, camera, hand tracking and a browser client"
 requires-python = ">=3.9"
+license = "MIT AND Apache-2.0"
+license-files = [
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "hexapod/static/vendor/mediapipe/LICENSE",
+]
 dependencies = [
     "pyserial>=3.5",
     "fastapi>=0.110",
@@ -18,7 +24,7 @@ webcam = ["opencv-python>=4.8"]
 hexapod = "hexapod.__main__:main"
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]

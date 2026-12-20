@@ -11,7 +11,12 @@ firmware. Everything above it moves to the Pi: inverse kinematics, gaits,
 safety trips, camera, IMU, hand tracking, a browser client and a status screen
 on the robot's roof.
 
-![The dry-run client walking a tripod gait: top-down foot view and the commanded 3D pose](docs/images/walk.gif)
+<p>
+  <img src="docs/images/hexapod-sim.png" width="455" alt="The hexapod standing in the browser simulator">
+  <img src="docs/images/hexapod-real-poster.jpg" width="260" alt="The physical hexapod walking on a patio">
+</p>
+
+[Try the simulator on antoine.md](https://antoine.md/#hexapod-sim) · [Watch the robot walk](docs/images/hexapod-real.mp4)
 
 ## What it does
 
@@ -49,6 +54,8 @@ block and hold W. `--no-hand` turns hand tracking off, `--no-tls` serves plain
 HTTP.
 
 The tests need no hardware either: `.venv/bin/pytest`.
+
+![The dry-run client walking a tripod gait, with a top-down foot view and the commanded 3D pose](docs/images/walk.gif)
 
 ![Operator client: battery, current, control loop, attitude, gait controls, camera, stance view and 3D pose](docs/images/client.png)
 
@@ -142,11 +149,11 @@ diagnoses that turned out wrong; the i2c one was believed for weeks.
 - [MediaPipe](https://github.com/google-ai-edge/mediapipe) provides the hand
   landmarker.
 
-Their licenses are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
 ## License
 
-MIT, copyright Antoine Boxho and Fin Warman. See [LICENSE](LICENSE).
+The project code, CAD and documentation use the [MIT license](LICENSE).
+The bundled MediaPipe code uses Apache-2.0. See the [third-party notices](THIRD_PARTY_NOTICES.md).
+
 Issues and pull requests are welcome; [CONTRIBUTING.md](CONTRIBUTING.md) says
 how to run the tests and what a change needs. If you build one, open an issue
 with a photo.
